@@ -32,7 +32,7 @@ Page page2 = Page.newInstance().setSize(18);
 Page pageOtherGUI = Page.newInstance().setSize(18);
 ```
 
-Agora vamos criar nossos construtores de GUIObject. Lembre-se que deverá sempre setar o onClick dos GUIObject com o resultado.
+Agora vamos criar nossos construtores de GUIObject. Lembre-se que se você desejar que o objeto realize alguma função deverá sempre setar o onClick dos GUIObject com o resultado.
 ```java
         GUIObjectBuilder bottom = GUIObjectBuilder.newInstance().setName("Botão Avancar pagina").setIcon(icon)
                 .setOnClick(new GUIObject.OnClick() {
