@@ -8,18 +8,18 @@ GUIManager.start(plugin);
 
 Vamos criar os ícones para botões de avançar e voltar página.
 ```java
-        ItemStack icon = new ItemStack(Material.STONE);
-        ItemStack icon2 = new ItemStack(Material.DIRT);
+ItemStack icon = new ItemStack(Material.STONE);
+ItemStack icon2 = new ItemStack(Material.DIRT);
         
-        ItemMeta meta = icon.getItemMeta();
+ItemMeta meta = icon.getItemMeta();
         
-        meta.setDisplayName("§aAvancar Pagina");
-        icon.setItemMeta(meta);
+meta.setDisplayName("§aAvancar Pagina");
+icon.setItemMeta(meta);
 
-        meta = icon2.getItemMeta();
-        meta.setDisplayName("§aVoltar pagina");
-        
-        icon2.setItemMeta(meta);
+meta = icon2.getItemMeta();
+meta.setDisplayName("§aVoltar pagina");
+
+icon2.setItemMeta(meta);
 ```
 
 Agora vamos criar nossos construtores de GUI e nossas páginas
@@ -27,9 +27,9 @@ Agora vamos criar nossos construtores de GUI e nossas páginas
 GUIBuilder builder = GUIBuilder.newInstance().setName("LOJA").setTitlte("§cMeu GUI");
 GUIBuilder otherGUI = GUIBuilder.newInstance().setName("Other GUI").setTitlte("§3Outro GUI");
 
-        Page page = Page.newInstance().setSize(18);
-        Page page2 = Page.newInstance().setSize(18);
-        Page pageOtherGUI = Page.newInstance().setSize(18);
+Page page = Page.newInstance().setSize(18);
+Page page2 = Page.newInstance().setSize(18);
+Page pageOtherGUI = Page.newInstance().setSize(18);
 ```
 
 Agora vamos criar nossos construtores de GUIObject. Lembre-se que deverá sempre setar o onClick dos GUIObject com o resultado.
@@ -73,28 +73,30 @@ Agora vamos criar nossos construtores de GUIObject. Lembre-se que deverá sempre
 
 Agora vamos adicionar os objetos nas páginas.
 ```java
-        pageOtherGUI.
-                addGUIObject(item.build())
-                .addGUIObject(17, bottom.build())
-                .addGUIObject(9, bottom2.build());
+pageOtherGUI.
+    addGUIObject(item.build())
+    .addGUIObject(17, bottom.build())
+    .addGUIObject(9, bottom2.build());
 
-        page
-                .addGUIObject(17, bottom.build())
-                .addGUIObject(9, bottom2.build())
-                .addGUIObject(item.build());
-        page2.
-                addGUIObject(17, bottom.build())
-                .addGUIObject(9, bottom2.build())
-                .addGUIObject(item.build())
-                .addGUIObject(itemOtherGUI.build());
+page
+    .addGUIObject(17, bottom.build())
+    .addGUIObject(9, bottom2.build())
+    .addGUIObject(item.build());
+
+page2.
+     addGUIObject(17, bottom.build())
+    .addGUIObject(9, bottom2.build())
+    .addGUIObject(item.build())
+    .addGUIObject(itemOtherGUI.build());
 ```
 
 Agora vamos adicionar as paginas ao GUI
 ```java
-        builder.addPage(page)
-                .addPage(page2);
+builder
+    .addPage(page)
+    .addPage(page2);
 
-        otherGUI.addPage(pageOtherGUI);
+otherGUI.addPage(pageOtherGUI);
 ```
 
 Agora vamos registrar os GUI
