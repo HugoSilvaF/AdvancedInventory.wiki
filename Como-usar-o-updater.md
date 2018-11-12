@@ -32,7 +32,7 @@ public class MinhaPagina extends Page {
 
     @Override
     public OnUpdate getUpdater() {
-        return update; //To change body of generated methods, choose Tools | Templates.
+        return update;
     }
 
 }
