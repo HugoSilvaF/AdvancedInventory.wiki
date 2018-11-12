@@ -38,7 +38,7 @@ Agora vamos criar nossos construtores de GUIObject. Lembre-se que se você desej
                 .setOnClick(new GUIObject.OnClick() {
                     @Override
                     public Result click(Source scr) {
-
+                        // Coloque aqui a função a ser realizada após o jogador clicar no objeto
                         return Result.NEXT_PAGE;
                     }
                 });
@@ -46,7 +46,7 @@ Agora vamos criar nossos construtores de GUIObject. Lembre-se que se você desej
                 .setOnClick(new GUIObject.OnClick() {
                     @Override
                     public Result click(Source scr) {
-
+                        // Coloque aqui a função a ser realizada após o jogador clicar no objeto
                         return Result.PREVIOUS_PAGE;
                     }
                 });
@@ -55,7 +55,7 @@ Agora vamos criar nossos construtores de GUIObject. Lembre-se que se você desej
                 .setOnClick(new GUIObject.OnClick() {
                     @Override
                     public Result click(Source scr) {
-
+                        // Coloque aqui a função a ser realizada após o jogador clicar no objeto
                         return Result.NOTHING;
                     }
                 });
@@ -65,6 +65,7 @@ Agora vamos criar nossos construtores de GUIObject. Lembre-se que se você desej
                 .setOnClick(new GUIObject.OnClick() {
                     @Override
                     public Result click(Source scr) {
+                        // Coloque aqui a função a ser realizada após o jogador clicar no objeto
                         return Result.OPEN_NEW;
 
                     }
