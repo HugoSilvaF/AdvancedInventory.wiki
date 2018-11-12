@@ -49,3 +49,8 @@ Agora vamos criar um GUI, adicionar esta página ao GUI e registra-lo.
 
         GUIManager.register(meuGUI);
 ```
+
+# Resultado
+
+![resultado](https://i.imgur.com/TNUkiHa.gifv)
+<img src="https://i.imgur.com/TNUkiHa.gifv" alt="INVENTORY">
