@@ -1,11 +1,12 @@
 # Como usar
 
-Primneiro vamos obter o GUIManager.
+Primneiro vamos iniciar o `GUIManager`.
 
 ```java
-GUIManager manager = new GUIManager(this);
+GUIManager.start(plugin);
 ```
-Depois vamos criar os ícones para botões de avançar e voltar página.
+
+Vamos criar os ícones para botões de avançar e voltar página.
 ```java
         ItemStack icon = new ItemStack(Material.STONE);
         ItemStack icon2 = new ItemStack(Material.DIRT);
@@ -98,8 +99,8 @@ Agora vamos adicionar as paginas ao GUI
 
 Agora vamos registrar os GUI
 ```java
-        manager.add(builder.build());
-        manager.add(otherGUI.build());
+GUIManager.register(builder.build());
+GUIManager.register(otherGUI.build());
 ```
 
 # Resultado
