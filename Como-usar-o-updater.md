@@ -52,5 +52,4 @@ Agora vamos criar um GUI, adicionar esta página ao GUI e registra-lo.
 
 # Resultado
 
-![resultado](https://i.imgur.com/TNUkiHa.gifv)
-<img src="https://i.imgur.com/TNUkiHa.gifv" alt="INVENTORY">
+<a href="https://imgflip.com/gif/2mbdyv"><img src="https://i.imgflip.com/2mbdyv.gif" title="made at imgflip.com"/></a>
